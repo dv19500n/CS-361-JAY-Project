@@ -1,7 +1,7 @@
 
 public class ScannerDemo {
 
-    private static String file1 = "prog1.jay";
+    private static String file1 = "scanner_tests.jay";
     private static int counter = 1;
 
     public static void main(String args[]) {

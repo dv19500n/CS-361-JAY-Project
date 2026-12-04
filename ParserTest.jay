@@ -1,6 +1,9 @@
 void main(){
-    boolean b1;
-    boolean b2;
-    boolean b3;
-    b3 = b1 || b2;
+	int x,y,max;
+	if (x > y){
+		max = x;
+}//int num; this line should skip
+else {
+	max = y;
+}
 }
