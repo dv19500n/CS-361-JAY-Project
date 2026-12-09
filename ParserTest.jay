@@ -2,8 +2,47 @@ void main(){
 	int x,y,max;
 	if (x > y){
 		max = x;
-}//int num; this line should skip
+}//int num; this should skip
 else {
 	max = y;
 }
 }
+//void main(){
+//	boolean b1;
+//	boolean b2;
+//	boolean b3;
+//	b3 = b1 || b2;
+//}
+//void main(){
+//boolean b1;
+//boolean b2;
+//b1 = true;
+//if (b1 == true) 
+ //   { b2 = true;} 
+//else 
+//    {b2 = false;}
+//}
+//void main(){
+//	int i;
+//	int n;
+//n =10;
+//while (i < n){
+//		i = i + 1;
+//}
+//}
+
+//void main({
+//	int x;
+//}
+//void main(){
+//	intx;
+//	x=2;
+//}
+//void main(){
+//int i;
+//i = 7;
+//}
+//void main(){
+//	bool b1;
+//	b1=true;
+//}
