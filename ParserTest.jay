@@ -7,12 +7,14 @@ else {
 	max = y;
 }
 }
+
 //void main(){
 //	boolean b1;
 //	boolean b2;
 //	boolean b3;
 //	b3 = b1 || b2;
 //}
+
 //void main(){
 //boolean b1;
 //boolean b2;
@@ -22,6 +24,7 @@ else {
 //else 
 //    {b2 = false;}
 //}
+
 //void main(){
 //	int i;
 //	int n;
@@ -31,9 +34,10 @@ else {
 //}
 //}
 
-//void main({
+//void main({//this has an error to check syntax error is working
 //	int x;
 //}
+
 //void main(){
 //	intx;
 //	x=2;
